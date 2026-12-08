@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/AmerExit International Relocation",
+    "platform": "Reddit",
+    "category": "Expatriation",
+    "memberCount": "95,000+ members",
+    "description": "Resources and discussions on expatriation, FEIE foreign earned income exclusions, FATCA compliance, and moving abroad.",
+    "joinUrl": "https://www.reddit.com/r/AmerExit/",
+    "tags": [
+      "amerexit",
+      "feie",
+      "fatca",
+      "relocation"
+    ],
+    "id": "tax-strategies-offshore-hub-reddit-15",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "title": "r/PassportPorn Second Citizenships",
     "platform": "Reddit",
     "category": "Dual Citizenship",
@@ -15,7 +34,7 @@
     "id": "tax-strategies-offshore-hub-reddit-14",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/AmerExit International Relocation",
-    "platform": "Reddit",
-    "category": "Expatriation",
-    "memberCount": "95,000+ members",
-    "description": "Resources and discussions on expatriation, FEIE foreign earned income exclusions, FATCA compliance, and moving abroad.",
-    "joinUrl": "https://www.reddit.com/r/AmerExit/",
-    "tags": [
-      "amerexit",
-      "feie",
-      "fatca",
-      "relocation"
-    ],
-    "id": "tax-strategies-offshore-hub-reddit-15",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Nomads Official Discord Community",
