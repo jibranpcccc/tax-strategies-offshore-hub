@@ -1,5 +1,24 @@
 [
   {
+    "title": "Expat Entrepreneurs Discord Lounge",
+    "platform": "Discord",
+    "category": "International Business",
+    "memberCount": "32,000+ members",
+    "description": "Networking hub for entrepreneurs running cross-border agencies, e-commerce brands, and consulting practices abroad.",
+    "joinUrl": "https://discord.gg/expats",
+    "tags": [
+      "expats",
+      "discord",
+      "business",
+      "entrepreneurs"
+    ],
+    "id": "tax-strategies-offshore-hub-discord-19",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "title": "FIRE Movement Official Discord",
     "platform": "Discord",
     "category": "Financial Freedom",
@@ -15,7 +34,7 @@
     "id": "tax-strategies-offshore-hub-discord-18",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1176,24 +1195,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Expat Entrepreneurs Discord Lounge",
-    "platform": "Discord",
-    "category": "International Business",
-    "memberCount": "32,000+ members",
-    "description": "Networking hub for entrepreneurs running cross-border agencies, e-commerce brands, and consulting practices abroad.",
-    "joinUrl": "https://discord.gg/expats",
-    "tags": [
-      "expats",
-      "discord",
-      "business",
-      "entrepreneurs"
-    ],
-    "id": "tax-strategies-offshore-hub-discord-19",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Nomad Capitalist Updates Telegram",
